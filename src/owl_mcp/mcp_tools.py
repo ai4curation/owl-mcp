@@ -172,7 +172,7 @@ async def remove_axiom(owl_file_path: str, axiom_str: str) -> str:
 async def find_axioms(
     owl_file_path: str,
     pattern: str,
-    limit=100,
+    limit: int=100,
     include_labels: bool = False,
     annotation_property: Optional[str] = None,
 ) -> list[str]:
@@ -203,7 +203,7 @@ async def find_axioms(
 @mcp.tool()
 async def get_all_axioms(
     owl_file_path: str,
-    limit=100,
+    limit: int = 100,
     include_labels: bool = False,
     annotation_property: Optional[str] = None,
 ) -> list[str]:
